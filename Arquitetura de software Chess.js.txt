@@ -1,0 +1,27 @@
+Arquitetura de software: Chess.js
+
+* O que é?
+	- Chess.js é uma aplicação web que permite jogos de xadrez entre pessoas em dispositivos diferentes ou no mesmo dispositivo.
+
+* Como funcionarão os jogos em dispositivos diferentes?
+	- A aplicação utilizará um sistema de salas com códigos para permitir que mais de uma sala seja criada e esteja em funcionamento simultaneamente no servidor. Os usuários (clients) utilizarão um código criado para a sala para poderem se juntar a uma partida seja como jogadores ou espectadores
+
+* Como funcionarão os jogos locais?
+	- Nos jogos locais, o jogo vai rodar apenas no front-end, então o servidor não criará nem alocará uma sala. Os jogadores vão jogar por turnos.
+
+* Como funcionarão as salas?
+	- As salas serão criadas por jogadores. Cada sala conterá um código que permitirá a entrada de outras pessoas naquela sala. O jogo só começará quando o usuário que criou a sala (admin da sala) escolher duas pessoas para jogar, podendo incluir ele mesmo, e clicar em começar partida, escolhendo o modo de jogo entre os modos clássico, rápido e blitz da partida de xadrez. Os usuários que não foram escolhidos para jogar ficarão de espectadores da partida até a mesma acabar ou podem sair da sala. Uma sala poderá ter varias partidas, não simultaneamente, mas uma de cada vez
+
+* Informações para escolher na sala
+	- Modo do xadrez (clássica, rápida, blitz)
+
+* Como funcionarão as contas dos usuários
+	- Para poder jogar, o usuário precisará fazer login (Isso vai me fazer aprender sobre banco de dados JSON, como fazer login com Google e etc..)
+	- O usuário terá as opções de fazer login diretamente digitando o email e a senha, ou fazer login com o Google
+	- Caso o usuário ainda não tenha conta no aplicativo, ele terá de criar sua conta digitando o nome de usuário (interessante um sistema para regular o nome de usuário criado pelas contas, talvez com IA), o email e sua senha + confirmação da senha e já será logado no aplicativo e poderá jogar (online ou local)
+
+* O que acontece se o admin de uma sala sair da sala?
+	- O sistema irá guardar as informações dos usuários, inclusive a ordem em que cada usuário entrou na sala depois do admin, então se o admin sair da sala, a segunda pessoa que entrou se tornará a admin da sala.
+
+* O que acontece se todos os usuários saírem da sala?
+	- A sala irá ser deletada do servidor e o código poderá ser utilizado em outra sala. 

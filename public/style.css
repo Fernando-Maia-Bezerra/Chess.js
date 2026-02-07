@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    height: 100vh;
+    background: linear-gradient(to right,#773e15, #6e5624);
+}
+
+header {
+    max-width: 90%;
+    padding: 20px;
+    display: flex;
+    align-items: end;
+    justify-content: end;
+}
+
+.login {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #fff;
+    color: #333;
+    transition: background-color 0.3s ease;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo {
+    margin-bottom: 40px;
+}
+
+.action {
+    display: flex;
+    justify-content: space-around;
+    width: 300px;
+}
+
+.local-game {
+    padding: 15px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    border: solid 3px #997d55;
+    border-radius: 5px;
+    background: linear-gradient(to right, #473220, #2c1e12);
+    color: #ffffff;
+    transition: background-color 0.3s ease;
+}
+.create-room {
+    padding: 15px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    border: solid 3px #473220;
+    border-radius: 5px;
+    background: linear-gradient(to right, #d9b786, #ba8c65);
+    color: #2c1e12;
+    transition: background-color 0.3s ease;
+}
+.game {
+    display: none;
+    width: 100vw;
+    max-width: fit-content;
+    background-color: #fff;
+}
